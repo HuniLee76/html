@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스마트콘 고객지원</title>
+<meta name="description" content="스마트콘(기프티콘 만료 알림 앱) 고객지원 — 문의처와 자주 묻는 질문">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root { --red:#FF3C42; --pale:#FFE3E4; --ink:#16161A; --sub:#6B6B73; --line:#ECECEF; --bg:#FAFAFB; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif; color:var(--ink);
+         background:var(--bg); line-height:1.65; word-break:keep-all; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:720px; margin:0 auto; padding:48px 22px 80px; }
+  header { text-align:center; padding:24px 0 36px; }
+  .logo { width:84px; height:84px; border-radius:20px; background:var(--red); display:inline-flex;
+          align-items:center; justify-content:center; box-shadow:0 10px 30px rgba(255,60,66,.28); }
+  .logo svg { width:46px; height:46px; }
+  h1 { margin-top:18px; font-size:30px; font-weight:800; letter-spacing:-.03em; }
+  .tag { margin-top:6px; color:var(--sub); font-size:16px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:18px; padding:26px 24px; margin-top:18px; }
+  .contact { text-align:center; }
+  .contact p { color:var(--sub); font-size:15px; }
+  .mail { display:inline-block; margin-top:14px; background:var(--red); color:#fff; text-decoration:none;
+          font-weight:700; font-size:17px; padding:14px 26px; border-radius:999px; }
+  .note { margin-top:12px; font-size:13px; color:var(--sub); }
+  h2 { font-size:20px; font-weight:800; letter-spacing:-.02em; margin:40px 4px 4px; }
+  details { border-top:1px solid var(--line); padding:18px 2px; }
+  details:first-of-type { border-top:none; }
+  summary { cursor:pointer; font-weight:700; font-size:16px; list-style:none; position:relative; padding-right:28px; }
+  summary::-webkit-details-marker { display:none; }
+  summary::after { content:"+"; position:absolute; right:2px; top:-2px; color:var(--red); font-size:22px; font-weight:600; }
+  details[open] summary::after { content:"–"; }
+  details > div { margin-top:10px; color:#33333A; font-size:15px; }
+  details ul { margin:8px 0 0 18px; }
+  .pill { display:inline-block; background:var(--pale); color:var(--red); font-weight:700; font-size:13px;
+          padding:2px 10px; border-radius:999px; }
+  a { color:var(--red); }
+  footer { margin-top:44px; text-align:center; font-size:13px; color:var(--sub); }
+  footer a { color:var(--sub); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="logo" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4z"/>
+        <path d="M14 6v12" stroke-dasharray="2 2.2"/>
+      </svg>
+    </div>
+    <h1>스마트콘 고객지원</h1>
+    <p class="tag">사진첩 속 기프티콘을 정리하고, 만료 전에 알려드립니다</p>
+  </header>
+
+  <section class="card contact">
+    <p>사용 중 불편한 점이나 궁금한 점을 보내 주세요.</p>
+    <a class="mail" href="mailto:hello.pointfive@gmail.com?subject=%5B%EC%8A%A4%EB%A7%88%ED%8A%B8%EC%BD%98%5D%20%EB%AC%B8%EC%9D%98">hello.pointfive@gmail.com</a>
+    <p class="note">기기 모델과 iOS 버전, 앱 버전(설정 탭 하단)을 함께 적어 주시면 더 빨리 도와드릴 수 있어요.</p>
+  </section>
+
+  <h2>자주 묻는 질문</h2>
+  <section class="card">
+
+    <details>
+      <summary>쿠폰 유효기간 연장·환불·바코드 오류는 어디에 문의하나요?</summary>
+      <div>
+        스마트콘은 쿠폰을 <b>보관하고 알려 주는 앱</b>이라, 쿠폰 자체의 연장·환불·사용 문제는 처리할 수 없습니다.
+        쿠폰 이미지나 받은 문자 하단에 적힌 <b>발행사</b>(쿠폰을 만든 회사)에 문의해 주세요.
+        앱의 <b>설정 → 고객센터</b>에서 주요 발행사·판매처 연락처를 확인할 수 있습니다.
+      </div>
+    </details>
+
+    <details>
+      <summary>만료 알림이 오지 않아요.</summary>
+      <div>
+        <ul>
+          <li>iPhone <b>설정 → 알림 → 스마트콘</b>에서 알림 허용이 켜져 있는지 확인해 주세요.</li>
+          <li>집중 모드(방해금지 등)가 켜져 있으면 알림이 표시되지 않을 수 있습니다.</li>
+          <li>앱의 <b>설정 → 테스트 알림 보내기</b>로 알림이 도착하는지 바로 확인할 수 있습니다.</li>
+          <li>무료 체험이 끝난 뒤에는 정식 버전을 구매해야 만료 알림이 다시 예약됩니다.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary>사진첩 스캔에서 쿠폰을 찾지 못해요.</summary>
+      <div>
+        <ul>
+          <li>사진 접근 권한이 <b>‘선택한 사진만’</b>으로 되어 있으면 선택한 사진만 확인합니다. iPhone 설정 → 스마트콘 → 사진에서 <b>전체 접근</b>으로 바꿔 주세요.</li>
+          <li>바코드가 잘려 있거나 흐린 이미지는 인식이 어려울 수 있습니다.</li>
+          <li>인식되지 않는 쿠폰은 홈 화면의 <b>＋</b> 버튼으로 직접 등록할 수 있습니다.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary>무료 체험과 정식 버전은 어떻게 다른가요?</summary>
+      <div>
+        설치 후 <b>14일 동안 모든 기능을 무료</b>로 쓰실 수 있습니다. 체험이 끝나면 <b>만료 알림 · 새 쿠폰 등록 · 캘린더 연동</b>이 멈춥니다.
+        이미 등록한 쿠폰 목록과 바코드, 상세 보기·수정·삭제, 이벤트 보기는 체험이 끝나도 계속 무료입니다.<br><br>
+        정식 버전은 <span class="pill">구독 아닌 1회 결제</span> 상품으로, 자동 갱신되지 않습니다. 스마트콘에는 광고가 없습니다.
+      </div>
+    </details>
+
+    <details>
+      <summary>휴대폰을 바꿨는데 정식 버전이 사라졌어요.</summary>
+      <div>
+        구매하신 것과 같은 Apple 계정으로 로그인돼 있으면 대부분 자동으로 정식 버전이 유지됩니다.
+        체험 상태로 보인다면 앱의 <b>설정 → 구매 복원</b>을 눌러 주세요. 추가 결제는 발생하지 않습니다.
+      </div>
+    </details>
+
+    <details>
+      <summary>결제를 환불받고 싶어요.</summary>
+      <div>
+        App Store 결제와 환불은 Apple이 처리합니다.
+        <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>에서
+        Apple 계정으로 로그인한 뒤 환불을 요청해 주세요.
+      </div>
+    </details>
+
+    <details>
+      <summary>등록한 쿠폰은 어디에 저장되나요? 앱을 지우면 어떻게 되나요?</summary>
+      <div>
+        쿠폰 정보와 이미지는 <b>이 기기 안에만</b> 저장되며 서버로 전송되지 않습니다. 회원가입도 필요 없습니다.
+        그래서 <b>앱을 삭제하면 등록한 쿠폰 정보도 함께 삭제</b>됩니다. 사진첩의 원본 기프티콘 이미지는 그대로 남아 있으니,
+        다시 설치한 뒤 사진첩 스캔으로 다시 등록할 수 있습니다.
+      </div>
+    </details>
+
+    <details>
+      <summary>이벤트 탭의 이벤트는 누가 진행하나요?</summary>
+      <div>
+        이벤트 탭은 기프티콘을 경품으로 주는 외부 이벤트를 모아 보여 줍니다. 응모와 경품 지급은 <b>각 주최사</b>가 진행하며,
+        스마트콘은 이벤트의 당사자나 주최자가 아닙니다. 이벤트 관련 문의는 해당 주최사에 해 주세요.
+      </div>
+    </details>
+
+  </section>
+
+  <footer>
+    <p><a href="https://hunilee76.github.io/html/smartcon_privacy.html">개인정보처리방침</a></p>
+    <p style="margin-top:6px">© 2026 스마트콘</p>
+  </footer>
+
+</div>
+</body>
+</html>
